@@ -1,0 +1,1 @@
+export default function AdminPortfolio(){ return <div className='p-6'><h1 className='font-playfair text-2xl text-charcoal mb-2'>AdminPortfolio</h1><p className='font-poppins text-sm text-charcoal/50'>Implement CRUD UI here.</p></div> }

@@ -1,0 +1,1 @@
+const mongoose=require('mongoose'); const s=new mongoose.Schema({title:String,description:String,image:String,active:{type:Boolean,default:true}},{timestamps:true}); module.exports=mongoose.model('Package',s)

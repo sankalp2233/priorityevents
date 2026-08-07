@@ -1,0 +1,1 @@
+const router=require('express').Router(), auth=require('../middleware/auth'); router.get('/',async(req,res)=>res.json([])); router.post('/',auth,async(req,res)=>res.json({})); router.put('/:id',auth,async(req,res)=>res.json({})); router.delete('/:id',auth,async(req,res)=>res.json({message:'Deleted'})); module.exports=router
